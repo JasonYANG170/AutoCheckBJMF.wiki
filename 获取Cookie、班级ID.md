@@ -1,4 +1,3 @@
-#### 获取Cookie、班级ID
 需要使用抓包软件（Fiddler,HttpCanary,抓包精灵）从微信抓取Cookie  
 使用Fiddler抓取演示：  
 1.打开Fiddler  
