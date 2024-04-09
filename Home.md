@@ -1,6 +1,9 @@
 Welcome to the AutoCheckBJMF wiki!
 #### 普通用户
-1.在releases下载AutoCheckBJMF.zip后解压运行AutoCheckBJMF.exe即可
+1.在releases下载AutoCheckBJMF.zip后解压运行AutoCheckBJMF.exe
+
+
+详细说明请查看**快速指南**
 #### 自动化用户
 1.下载源码，按需求修改注释
 #### 快速指南
