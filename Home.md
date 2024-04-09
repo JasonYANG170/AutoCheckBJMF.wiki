@@ -1,22 +1,10 @@
 Welcome to the AutoCheckBJMF wiki!
-## 支持的签到模式  
-- ✅ 二维码签到（验证通过）
-- ✅ GPS签到  （验证通过）
-- 🚧 密码签到  
 
-## 功能
-- ✅ 定时检测GPS签到任务
-- ✅ 24小时无人值守
-- ✅ 通过自定义经纬度完成定位签到
-- ✅ 定时开启
-- ✅ 导入json配置文件  
 
-如遇问题，请向我提出issues
-## 提醒
-1.如果你**退出登录**或者**重新登录微信**，Cookie是会变更的，是**需要重新抓包获取新的Cookie**，除非你电脑不关机，或者关机后微信不登录，Cookie才不会变，其实更**建议你们从手机抓包软件抓取微信Cookie**，因为手机微信一般不会退出，所以Cookie不容易失效，但是电脑抓简单一点  
+[如何获取Cookie、班级ID](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E8%8E%B7%E5%8F%96Cookie%E3%80%81%E7%8F%AD%E7%BA%A7ID)
 
-2.使用浏览器获取的Cookie不稳定会失效，建议用户从微信抓取Cookie。  
 
-3.使用电脑抓取的Cookie会在微信关闭时变更，再次使用请重新抓取。  
+[如何获取GPS坐标](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E8%8E%B7%E5%8F%96GPS%E5%9D%90%E6%A0%87)
 
-4.班级魔方屏蔽了海外IP，请使用中国IP的设备运行，否则会出现连接超时。  
+
+[如何保存永久配置文件](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E4%BF%9D%E5%AD%98%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
