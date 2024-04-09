@@ -1,6 +1,9 @@
 Welcome to the AutoCheckBJMF wiki!
-
-
+#### 普通用户
+1.在releases下载AutoCheckBJMF.zip后解压运行AutoCheckBJMF.exe即可
+#### 自动化用户
+1.下载源码，按需求修改注释
+#### 快速指南
 [如何获取Cookie、班级ID](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E8%8E%B7%E5%8F%96Cookie%E3%80%81%E7%8F%AD%E7%BA%A7ID)
 
 
