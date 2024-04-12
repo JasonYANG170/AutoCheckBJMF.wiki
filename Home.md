@@ -3,7 +3,7 @@ Welcome to the AutoCheckBJMF wiki!
 1.在releases下载AutoCheckBJMF.zip后解压运行AutoCheckBJMF.exe
 
 
-详细说明请查看**快速指南**
+详细说明请查看**使用指南**
 #### 自动化用户
 1.下载源码，按需求修改注释
 #### 使用指南
