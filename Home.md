@@ -1,8 +1,10 @@
 Welcome to the AutoCheckBJMF wiki!
 ### 1.程序运行
 ##### 普通用户
-在releases下载AutoCheckBJMF.zip后解压运行AutoCheckBJMF.exe  
-配置说明请查看**使用指南**
+Windows用户请下载msi后缀的安装包文件  
+旧版Windwos用户请下载zip文件解压使用  
+Mac及Linux用户请下载Source code文件在Python编译器中运行main.python  
+**配置教程请查看使用指南**
 ##### 自动化用户
 下载源码，按需求修改注释
 ### 2.使用指南
