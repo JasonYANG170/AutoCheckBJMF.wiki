@@ -1,5 +1,5 @@
 需要使用抓包软件（Fiddler,HttpCanary,抓包精灵）从微信抓取Cookie  
-**注意：Cookie是会变的，每当你打开电脑时都需要重新获取一次Cookie**  
+**注意：Cookie是会变的，每签到成功一次后都需要重新获取Cookie才能完成第二次签到**  
 如果你无法检索到正在进行的签到，90%都是Cookie或班级ID不正确
 
 使用Fiddler抓取演示：  
