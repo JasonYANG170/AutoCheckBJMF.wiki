@@ -27,4 +27,3 @@ Mac及Linux用户请下载Source code文件在Python编译器中运行main.pytho
 
 [找不到签到？](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E8%8E%B7%E5%8F%96Cookie%E3%80%81%E7%8F%AD%E7%BA%A7ID)
 
-[常见问题](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
