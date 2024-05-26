@@ -19,11 +19,9 @@ Mac及Linux用户请下载Source code文件在Python编译器中运行main.pytho
 [如何修改GPS+拍照模式上传的照片](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/GPS-%E6%8B%8D%E7%85%A7%E6%A8%A1%E5%BC%8F)
 
 
-### 常见问题
-如果遇到闪退，请仔细检查是否按教程进行，以及是否打开网络。
+### 常见问题 
+[为什么程序闪退？](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E7%A8%8B%E5%BA%8F%E9%97%AA%E9%80%80)  
 
-
-Cookie 会变更，建议每半个月抓取一次，修改请查看如何修改配置文件  
 [如何修改配置文件？](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E4%BF%9D%E5%AD%98%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)  
 
 [找不到签到？](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E8%8E%B7%E5%8F%96Cookie%E3%80%81%E7%8F%AD%E7%BA%A7ID)
