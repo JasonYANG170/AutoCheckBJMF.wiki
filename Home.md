@@ -4,9 +4,9 @@ Welcome to the AutoCheckBJMF wiki!
 Windows用户请下载msi后缀的安装包文件  
 旧版Windwos用户请下载zip文件解压使用  
 Mac及Linux用户请下载Source code文件在Python编译器中运行main.python  
-**配置教程请查看使用指南**
-##### 自动化用户
-下载源码，按需求修改注释
+**配置教程请查看使用指南**  
+
+[服务器用户](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7)
 ### 2.程序配置指南
 
 
