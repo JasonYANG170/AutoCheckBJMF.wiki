@@ -10,7 +10,7 @@ Mac及Linux用户请下载Source code文件在Python编译器中运行main.pytho
 **安装在C盘请右键管理员权限运行**   
 配置教程请查看程序配置指南
 ##### 高级用户
-[服务器用户](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7)
+[服务器用户](https://github.com/JasonYANG170/AutoCheckBJMF/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%94%A8%E6%88%B7)
 
 ***
 
